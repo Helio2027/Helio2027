@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Helio 👋
 
-<!--
-**Helinho2026/Helinho2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de tecnologia em formação, com foco em desenvolvimento de software e inteligência artificial.
 
-Here are some ideas to get you started:
+## O que estou estudando agora
+- ☕ Java e IA (machine learning) — curso online do Itaú
+- 🐍 Python — curso do Santander
+- 🎓 Graduação na Uninter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certificados
+- [Introdução à Engenharia de Prompts — DIO](https://www.dio.me/certificate/EHCEYUJC)
+- [Potencializando Seus Estudos e Carreira com IA — DIO](https://www.dio.me/certificate/MFL4CVEF)
+
+## Aqui você vai encontrar
+Exercícios e projetos dos meus cursos, organizados por tema, conforme avanço nos estudos.
